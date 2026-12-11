@@ -1,0 +1,37 @@
+// Contrato estable v1: no cambiar identificadores ni valores.
+export const GROUPS = {CN:'Cómicos normales',NN:'Navideños normales',CS:'Cómicos sorpresa',NS:'Navideños sorpresa'};
+const rows = [
+['CN01','El espejo','Uno realiza movimientos y el otro los imita durante 15 segundos.',2],
+['CN02','La cámara lenta','Representar una discusión matrimonial en cámara lenta, sin hablar.',2],
+['CN03','El vendedor','Venderle al público un zapato como si fuera un producto revolucionario.',2],
+['CN04','El traductor','Uno habla en un idioma inventado y el otro traduce.',2],
+['CN05','La estatua','Mantener una pose divertida en pareja durante 15 segundos.',2],
+['CN06','La orquesta','Uno dirige y el otro imita tres instrumentos musicales.',2],
+['CN07','El desfile','Caminar juntos como modelos de una pasarela extravagante.',2],
+['CN08','El noticiero','Presentar como noticia de última hora que se acabó la comida.',2],
+['NN01','Villancico exprés','Cantar juntos un villancico durante 15 segundos.',2],
+['NN02','El regalo que no me gustó','Uno entrega un regalo imaginario y el otro debe fingir que le encantó, aunque sea algo completamente absurdo.',2],
+['NN03','El regalo invisible','Cada integrante recibe un regalo imaginario. Ambos abren sus respectivos regalos y representan exageradamente su reacción.',2],
+['NN04','Navidad congelada','Representar juntos una escena navideña como estatuas.',2],
+['NN05','El burrito sabanero','Cantar y representar el villancico con movimientos.',2],
+['NN06','El comercial navideño','Inventar juntos un comercial para vender una hallaca, un tamal o su comida navideña preferida.',2],
+['NN07','Navidad en Hollywood','Representar una escena navideña dramática.',2],
+['NN08','El árbol humano','Uno representa un árbol y el otro lo decora imaginariamente.',2],
+['CS01','Una pareja, cuatro brazos','Uno se coloca detrás del otro y utiliza sus brazos para representar los movimientos del compañero mientras este explica cómo preparar una comida.',3],
+['CS02','No te rías','Intentar hacer reír a su pareja sin tocarla.',3],
+['CS03','El doblaje','Uno mueve los labios y el otro improvisa su voz.',3],
+['CS04','Cambio de personaje','Imitarse mutuamente de manera cariñosa.',2],
+['CS05','El discurso absurdo','Improvisar un discurso agradeciendo un premio por lavar platos.',1],
+['CS06','La coreografía','Inventar y ejecutar cuatro pasos sincronizados.',4],
+['CS07','El robot enamorado','Declararse amor hablando y moviéndose como robots.',2],
+['CS08','Una película de nuestra vida','Representar juntos, sin utilizar palabras, algún momento de su historia: cuando se conocieron, su boda, el nacimiento de sus hijos u otro acontecimiento importante. El público deberá adivinar qué momento están representando.',4],
+['NS01','Villancico al revés','Cantar un villancico utilizando únicamente la sílaba «la» para que el público lo adivine.',3],
+['NS02','Navidad urbana','Improvisar un rap navideño en pareja.',4],
+['NS03','El coro extraño','Cantar un villancico imitando sonidos de animales.',2],
+['NS04','El regalo imposible','Convencer al público de que una media es el mejor regalo de Navidad.',1],
+['NS05','Navidad sin palabras','Representar tres elementos navideños para que el público los adivine.',3],
+['NS06','La canción improvisada','Inventar una canción que incluya Jesús, matrimonio y Navidad.',4],
+['NS07','El baile navideño','Improvisar una coreografía navideña sincronizada.',3],
+['NS08','El villancico dramático','Cantar juntos un villancico como si estuvieran protagonizando una telenovela extremadamente dramática.',3]
+];
+export const BANK=Object.freeze(rows.map(([id,title,description,points])=>Object.freeze({id,title,description,points,group:id.slice(0,2)})));
